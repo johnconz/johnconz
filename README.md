@@ -2,28 +2,33 @@
 
 Graduate researcher focused on applied machine learning and remote sensing.
 
+
 ## Selected Projects
 
 - **Polarimetric Object Segmentation**  
   PyTorch pipeline for input-dependent segmentation on a custom polarimetric dataset with Python lazy loading for data processing.
-  
   → [GitHub Repository](https://github.com/johnconz/Thesis)
+
 
 - **Adaptive Resonance Theory Neural Network (ARTNN) Image Reconstruction**  
   An unsupervised neural network trained with the goal of reconstructing compressed images.  
   → [GitHub Repository](https://github.com/johnconz/ARTNN-Image-Reconstruction)
 
+
 - **Python TCP Proxy Server**  
   Simple TCP proxy server built with socket programming and able to cache web pages when receiving GET requests.  
   → [GitHub Repository](https://github.com/johnconz/Networking-Project-2)
+
 
 - **Voice Modulation with Chebyshev and Butterworth Filters**  
   Recorded messages fed into mathematically derived and analyzed digital filters.  
   → [GitHub Repository](https://github.com/johnconz/Signals-And-Systems-Final-Project)
 
+
 - **μC/OS-II Embedded System**  
   An embedded system navigatable via custom menus and featuring a variety of simple functions tested on an Altera DE-2 board; contains software and hardware instantiations in C and VHDL, respectively.   
   → [GitHub Repository](https://github.com/johnconz/Embedded-System)
+
 
 ## Tools & Skills
 - Python, PyTorch
@@ -33,6 +38,7 @@ Graduate researcher focused on applied machine learning and remote sensing.
 - Git
 - x86 + RISC-V assembly
 - VHDL
+
 
 ## Contact Me
 
