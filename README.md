@@ -6,23 +6,24 @@ Graduate researcher focused on applied machine learning and remote sensing.
 
 - **Polarimetric Object Segmentation**  
   PyTorch pipeline for input-dependent segmentation on a custom polarimetric dataset with Python lazy loading for data processing.
-  → [GitHub repository](https://github.com/johnconz/Thesis)
+  
+  → [GitHub Repository](https://github.com/johnconz/Thesis)
 
 - **Adaptive Resonance Theory Neural Network (ARTNN) Image Reconstruction**  
   An unsupervised neural network trained with the goal of reconstructing compressed images.  
-  → [GitHub repository](https://github.com/johnconz/ARTNN-Image-Reconstruction)
+  → [GitHub Repository](https://github.com/johnconz/ARTNN-Image-Reconstruction)
 
 - **Python TCP Proxy Server**  
   Simple TCP proxy server built with socket programming and able to cache web pages when receiving GET requests.  
-  → [GitHub repository](https://github.com/johnconz/Networking-Project-2)
+  → [GitHub Repository](https://github.com/johnconz/Networking-Project-2)
 
 - **Voice Modulation with Chebyshev and Butterworth Filters**  
   Recorded messages fed into mathematically derived and analyzed digital filters.  
-  → [GitHub repository](https://github.com/johnconz/Signals-And-Systems-Final-Project)
+  → [GitHub Repository](https://github.com/johnconz/Signals-And-Systems-Final-Project)
 
 - **μC/OS-II Embedded System**  
   An embedded system navigatable via custom menus and featuring a variety of simple functions tested on an Altera DE-2 board; contains software and hardware instantiations in C and VHDL, respectively.   
-  → [GitHub repository](https://github.com/johnconz/Embedded-System)
+  → [GitHub Repository](https://github.com/johnconz/Embedded-System)
 
 ## Tools & Skills
 - Python, PyTorch
