@@ -33,8 +33,7 @@ Graduate researcher focused on applied machine learning and remote sensing.
 - x86 + RISC-V assembly
 - VHDL
 
-## Contacts
+## Contact Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/johnconz)
 [![Email](https://img.shields.io/badge/Email-555555?style=for-the-badge&logo=gmail&logoColor=white)](mailto:connor.prikkel@email.com)
-[![Google Scholar]([https://img.shields.io/badge/Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=yyrMe4YAAAAJ&hl=en&oi=ao)
