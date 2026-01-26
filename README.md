@@ -6,7 +6,7 @@ Graduate researcher focused on applied machine learning and remote sensing.
 ## Selected Projects
 
 - **Polarimetric Object Segmentation**  
-  PyTorch pipeline for input-dependent segmentation on a custom polarimetric dataset with Python lazy loading for data processing.
+  PyTorch pipeline for input-dependent segmentation on a custom polarimetric dataset with Python lazy loading for data processing.\
   → [GitHub Repository](https://github.com/johnconz/Thesis)
 
 
