@@ -14,12 +14,6 @@ Graduate researcher focused on applied machine learning and remote sensing.
   An unsupervised neural network trained with the goal of reconstructing compressed images.  
   → [GitHub Repository](https://github.com/johnconz/ARTNN-Image-Reconstruction)
 
-
-[comment]: <> - **Python TCP Proxy Server**  
-[comment]: <> Simple TCP proxy server built with socket programming and able to cache web pages when receiving GET requests.  
-[comment]: <> → [GitHub Repository](https://github.com/johnconz/Networking-Project-2)
-
-
 - **Voice Modulation with Chebyshev and Butterworth Filters**  
   Recorded messages fed into mathematically derived and analyzed digital filters.  
   → [GitHub Repository](https://github.com/johnconz/Signals-And-Systems-Final-Project)
