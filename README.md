@@ -15,9 +15,9 @@ Graduate researcher focused on applied machine learning and remote sensing.
   → [GitHub Repository](https://github.com/johnconz/ARTNN-Image-Reconstruction)
 
 
-- **Python TCP Proxy Server**  
-  Simple TCP proxy server built with socket programming and able to cache web pages when receiving GET requests.  
-  → [GitHub Repository](https://github.com/johnconz/Networking-Project-2)
+[comment]: <> - **Python TCP Proxy Server**  
+[comment]: <> Simple TCP proxy server built with socket programming and able to cache web pages when receiving GET requests.  
+[comment]: <> → [GitHub Repository](https://github.com/johnconz/Networking-Project-2)
 
 
 - **Voice Modulation with Chebyshev and Butterworth Filters**  
